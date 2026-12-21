@@ -1,16 +1,65 @@
-<h1 align="center">Hi 👋, I'm Mohammad Badangiz</h1>
-<h3 align="center">A passionate frontend developer</h3>
+# Hi, I'm Mohammad Badangiz 👋
 
-- 🌱 I’m currently learning **NextJs**
+**Frontend Developer** crafting modern web experiences with **React**, **Next.js** & **TypeScript**  
+*Also experienced in backend development with **NestJS** & **PostgreSQL***
 
-- 💬 Ask me about **React, TypeScript, Javascript, Html5 & CSS**
+[![Email](https://img.shields.io/badge/Email-mbz3a1998%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mbz3a1998@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Badangiz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://ir.linkedin.com/in/mohammad-badangiz-5b1186322)
 
-- 📫 How to reach me **mbz3a1998@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+### 👨‍💻 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+- 💻 **Frontend-focused** developer passionate about clean UI, performance, and scalable component architecture
+- ⚙️ Comfortable building full-stack features and REST APIs with **NestJS** & **PostgreSQL**
+- 🎨 Detail-oriented when translating **Figma** designs into pixel-perfect interfaces
+- 📍 Based in Mazandaran, Iran
 
+---
+
+### 🛠 Tech Stack
+
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" alt="Frontend Stack" />
+
+**Backend & Databases**  
+<img src="https://skillicons.dev/icons?i=nestjs,postgres,mysql" alt="Backend & Database Stack" />
+
+**Tools**  
+<img src="https://skillicons.dev/icons?i=git,figma,postman" alt="Tools" />
+
+---
+
+### 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mbadangiz/plant-shop-app"><b>🌿 plant-shop-app</b></a><br/>
+      <sub>Modern plant e-commerce web application</sub><br/><br/>
+      <code>TypeScript</code> <code>React</code>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mbadangiz/02MiniOnlineShop"><b>🛒 02MiniOnlineShop</b></a><br/>
+      <sub>Online shop frontend with clean shopping flow</sub><br/><br/>
+      <code>JavaScript</code> <code>Frontend</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mbadangiz/NFT_FirstClassProjects"><b>💎 NFT_FirstClassProjects</b></a><br/>
+      <sub>NFT marketplace interface & components</sub><br/><br/>
+      <code>JavaScript</code> <code>UI</code>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mbadangiz/react-date"><b>📅 react-date</b></a><br/>
+      <sub>Date picker / date utility built in React</sub><br/><br/>
+      <code>React</code> <code>JavaScript</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Stats
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mbadangiz&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mbadangiz&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" />
